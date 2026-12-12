@@ -27,7 +27,7 @@ button {
   border-radius: 8px;
 }
 
-.button:hover {
+button:hover {
   background-color: #003bb3;
   transform: translateY(-2px);    
 }
