@@ -28,8 +28,9 @@ button {
 }
 
 .button:hover {
-  bg-color: #000000
-    }
+  background-color: #003bb3;
+  transform: translateY(-2px);    
+}
 
 #temperature {
   font-size: 3rem;
