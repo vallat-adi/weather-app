@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Weather</h1>
+
+    <form id="search-form">
+      <label for="city-input">City</label>
+      <input id="city-input" name="city" type="search" placeholder="e.g. Chicago" autocomplete="off" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Status messages: loading, not found, errors -->
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <!-- Shown when a name matches more than one place (e.g. "Springfield") -->
+    <section id="matches" hidden>
+      <h2>Which one?</h2>
+      <ul id="match-list"></ul>
+    </section>
+
+    <!-- Current weather for the chosen city -->
+    <section id="weather" hidden>
+      <h2 id="place-name"></h2>
+      <p id="temperature"></p>
+      <p id="condition"></p>
+      <dl>
+        <dt>Feels like</dt><dd id="feels-like"></dd>
+        <dt>Humidity</dt><dd id="humidity"></dd>
+        <dt>Wind</dt><dd id="wind"></dd>
+      </dl>
+      <p id="updated"></p>
+    </section>
+  </main>
+
+  <footer>
+    Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

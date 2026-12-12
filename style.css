@@ -1,0 +1,50 @@
+/* Barebones styles: readable defaults only. UX and visual design come later. */
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+input {
+  flex: 1;
+  min-width: 12rem;
+  padding: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+}
+
+#temperature {
+  font-size: 3rem;
+  margin: 0;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+}
+
+dd {
+  margin: 0;
+}
+
+#match-list button {
+  margin-bottom: 0.25rem;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+}
