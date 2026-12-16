@@ -11,7 +11,7 @@ body {
 form {
   display: flex;
   flex-wrap: wrap;
-  flex-direction: vertical;
+  flex-direction: column;
   gap: 0.5rem;
   align-items: center;
 }
